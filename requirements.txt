@@ -1,0 +1,18 @@
+# CSV to SVP Converter - Requirements
+# Author: Keith Villarante
+# Version: 2.0.0
+
+# Core dependencies (included with Python)
+# tkinter - GUI framework (built-in)
+# math - Mathematical functions (built-in)
+# datetime - Date/time handling (built-in)
+# os - Operating system interface (built-in)
+# sys - System-specific parameters (built-in)
+
+# Build dependencies
+pyinstaller>=5.0.0
+
+# Optional: For enhanced GUI (if you want to upgrade later)
+# customtkinter>=5.0.0  # Modern GUI framework
+# pillow>=9.0.0         # Image processing
+
